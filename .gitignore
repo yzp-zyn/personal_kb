@@ -1,0 +1,42 @@
+# 本地密钥
+.env
+.env.*
+!.env.example
+
+# IDE / 编辑器
+.idea/
+.vscode/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# 本地临时目录
+.tmp/
+.test_tmp/
+.tmp_pip/
+
+# 本地生成的数据（保留手工维护的文档和目录占位）
+data/raw/*
+!data/raw/.gitkeep
+data/vector/*
+!data/vector/.gitkeep
+data/meta/*
+!data/meta/.gitkeep
+data/logs/*
+!data/logs/.gitkeep
+data/knowledge/readme_summary/*
+!data/knowledge/readme_summary/.gitkeep
+
+# 操作系统
+Thumbs.db
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
+.streamlit_home/
